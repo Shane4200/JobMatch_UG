@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+.corevenv/
+venv/
+env/
+
+# Python caches and build artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Local configuration and secrets
+.env
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+*.swp
