@@ -56,6 +56,12 @@ JobMatch_UG/
 - **Matching**: each required skill contributes equally to a skill-overlap score, which is blended 60/40 with TF-IDF cosine similarity. The dashboard shows the contribution of every matched and missing skill.
 - **ScamGuard**: red-flag rule families each add weight, blended 60/40 with an ML probability. The dashboard shows the matched phrases and the ML terms pushing a prediction toward "scam".
 
+## Presentation
+
+- `presentation/JobMatch_UG_Project_Presentation.pptx` — 16-slide, 16:9 project defence deck with speaker notes.
+- `presentation/JobMatch_UG_Project_Presentation.pdf` — PDF preview.
+- `presentation/JobMatch_UG_Presentation_Guide.md` — full run-through, short 2–3 minute path and delivery tips.
+
 ## Data
 
 Job adverts are curated manually from public Ugandan job boards (BrighterMonday Uganda, Fuzu Uganda). The scam classifier uses a public Kaggle dataset plus Ugandan red-flag patterns. No sensitive student or personal records are processed.
