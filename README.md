@@ -58,9 +58,9 @@ JobMatch_UG/
 
 ## Presentation
 
-- `presentation/JobMatch_UG_Project_Presentation.pptx` — 16-slide, 16:9 project defence deck with speaker notes.
-- `presentation/JobMatch_UG_Project_Presentation.pdf` — PDF preview.
-- `presentation/JobMatch_UG_Presentation_Guide.md` — full run-through, short 2–3 minute path and delivery tips.
+- `presentation/JobMatch_UG_Project_Presentation.pptx` - 15-slide, 16:9 exam-aligned deck with speaker notes.
+- `presentation/JobMatch_UG_Project_Presentation.pdf` - PDF preview.
+- `presentation/JobMatch_UG_Presentation_Guide.md` - speaking script, exam map, timing and Q&A preparation.
 
 ## Data
 
